@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Primera App Kotlin</string>
+    <string name="title">Primera App Kotlin</string>
+    <string name="start_message">Proyecto inicial creado con Android Studio</string>
+    <string name="running_message">MainActivity esta declarada y funcionando</string>
+    <string name="counter_initial">Presiona el boton para probar la app</string>
+    <string name="counter_message">Clicks: %1$d</string>
+    <string name="main_button">Probar MainActivity</string>
+    <string name="toast_message">La app funciona correctamente</string>
+</resources>
